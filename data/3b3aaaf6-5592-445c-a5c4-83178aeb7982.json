@@ -1,0 +1,377 @@
+{
+  "topic_id": "3b3aaaf6-5592-445c-a5c4-83178aeb7982",
+  "topic": "How to Identify High-Value AI Use Cases in Enterprises",
+  "duration": "60 seconds",
+  "content_type": "youtube_shorts",
+  "audience": "Enterprise professionals, AI architects, managers, consultants, CIO aspirants",
+  "tone": "Smart, practical, executive, calm authority, not hype-driven",
+  "creator_positioning": "Enterprise AI Insider",
+  "include_calendar": true,
+  "include_thumbnail": true,
+  "metadata": {
+    "created_at_utc": "2026-05-12T18:11:51.491894+00:00",
+    "workflow_version": "v2.0",
+    "agent_flow": [
+      "research",
+      "insights",
+      "draft_script",
+      "script_review",
+      "final_script",
+      "visuals",
+      "linkedin",
+      "thumbnail",
+      "calendar"
+    ],
+    "saved_at_utc": "2026-05-12T18:15:56.198328+00:00"
+  },
+  "research": {
+    "enterprise_context": "Boards want AI ROI in quarters, not years. The fastest path is prioritizing use cases that align to material value pools, fit your data and architecture today, and pass governance with minimal friction. Think portfolio triage over one-off POCs.",
+    "audience_pain_points": [
+      "Too many AI ideas, no consistent way to compare or pick winners.",
+      "POCs stall at integration due to data, access, or architecture gaps.",
+      "Weak adoption plans—no clear owner, KPIs, or change management."
+    ],
+    "business_value_levers": [
+      "Cost-to-serve: automate repetitive tasks and assist complex workflows.",
+      "Revenue: accelerate proposals, deal support, and next-best actions.",
+      "Risk/quality: standardize decisions with traceability and controls."
+    ],
+    "key_frameworks": [
+      "VFR Scoring: Value (impact x reach x frequency), Feasibility (data, systems, change), Risk (compliance/safety). Weight, score, and rank.",
+      "Moment-of-Work Mapping: Find high-friction steps (retrieve, summarize, decide, generate) and target AI augmentation at those micro-moments.",
+      "Data Readiness Gate: Check availability, permissions, sensitivity, lineage; rate Bronze/Silver/Gold—only Gold proceeds to build."
+    ],
+    "common_mistakes": [
+      "Starting with a model choice instead of a business workflow and KPI.",
+      "Underestimating TCO: tokens, retrieval, monitoring, evaluations, human review.",
+      "Skipping governance: no guardrails, eval metrics, or human-in-the-loop."
+    ],
+    "consulting_angle": "Run a 10-day Use-Case Triage Sprint: inventory ideas, VFR-score them, surface a top-5 with ROI hypotheses, reference architecture (RAG/agent/predictive), data/governance gates, and a 90-day execution plan with owners and KPIs.",
+    "safe_examples": [
+      "Hypothetical example: Claims adjuster copilot that ingests documents, retrieves policy rules, and drafts recommendations for human approval.",
+      "Hypothetical example: Procurement spend classifier that normalizes suppliers and enriches categories to improve sourcing decisions.",
+      "Hypothetical example: RFP response assistant grounded in approved content and legal clauses to accelerate compliant proposals."
+    ],
+    "risk_notes": [
+      "Data privacy/sovereignty: enforce minimization, masking, and tenant isolation; restrict training on sensitive data.",
+      "Hallucinations/unsafe output: ground with RAG, add policy filters, track evaluation metrics, require human approval on high-risk steps.",
+      "Cost and lock-in: use abstraction layers for models/vector stores, set usage budgets, and monitor cost per outcome."
+    ]
+  },
+  "insights": {
+    "core_angle": "Run a 10-day Use-Case Triage Sprint—score ideas with VFR, gate by data readiness, and target micro-moment workflows—to pick AI winners you can ship in a quarter.",
+    "contrarian_insight": "Stop chasing the perfect model. Most near-term AI ROI comes from boring workflow micro-moments that already fit your data and governance.",
+    "three_key_points": [
+      "VFR Scoring: quantify Value x Reach x Frequency, Feasibility (data/systems/change), and Risk; weight, score, and rank.",
+      "Data Readiness Gate: only “Gold” data (available, permitted, low sensitivity, clear lineage) proceeds to build.",
+      "Moment-of-Work Mapping: target retrieve/summarize/decide/generate steps; assign an owner, KPI, and a 90-day plan."
+    ],
+    "best_safe_example": "Hypothetical example: RFP response assistant grounded in approved content and legal clauses to accelerate compliant proposals.",
+    "recommended_script_direction": "Hook (0-3s): Boards want AI ROI in quarters—not years. Stop random POCs. Problem (3-10s): Too many ideas, POCs die in integration, no owners or KPIs. Solution (10-45s): 1) Inventory ideas and VFR-score them—Value, Feasibility, Risk. 2) Run a Data Readiness Gate—only Gold data moves forward. 3) Map the moment-of-work—where people retrieve, summarize, decide, or generate—and design AI to assist there. 4) Produce a top-5 with ROI hypotheses, a reference architecture (RAG/agent/predictive), governance gates, owners, and 90-day KPIs. Example (45-55s): Hypothetical RFP assistant: pulls approved content and legal clauses, drafts responses for human review—high value, feasible, controlled risk. CTA (55-60s): Want ROI fast? Run a 10-day Use-Case Triage Sprint. Comment “TRIAGE” for the template.",
+    "must_avoid": [
+      "Promising specific ROI numbers or client results.",
+      "Leading with model names or tech-first POCs instead of workflows and KPIs.",
+      "Skipping governance, evaluation metrics, or human-in-the-loop for high-risk steps.",
+      "Ignoring total cost of ownership (tokens, retrieval, monitoring, evaluation, human review).",
+      "Using non-Gold or sensitive data without permissions, masking, and isolation.",
+      "Vague adoption plans—no clear owner, KPI, or 90-day execution path.",
+      "Lock-in to a single model or vendor without abstraction and budgets."
+    ],
+    "suggested_takeaway": "Treat AI like a portfolio: VFR + Data Gate + micro-moments = a shippable top-5 in 90 days."
+  },
+  "draft_script": {
+    "hook": "Boards want AI ROI in quarters, not years. Stop random POCs.",
+    "script": "Boards want AI ROI in quarters, not years. Stop random POCs. Too many ideas, no owners, no KPIs—so nothing ships. Here’s the 10-day Use-Case Triage Sprint.\n\nOne: VFR scoring. For each idea, quantify Value, Reach, and Frequency—then feasibility across data, systems, change, and total cost of ownership—and risk. Weight, score, and rank.\n\nTwo: Data Readiness Gate. Only Gold data moves: it’s available, permitted, low-sensitivity, and has clear lineage. Anything else parks until governance and masking are in place.\n\nThree: Map the moment-of-work. Identify the micro-steps where people retrieve, summarize, decide, or generate. Design assist, set the human-in-the-loop, assign an owner, KPI, and a 90-day plan.\n\nHypothetical example: an RFP assistant grounded in approved content and legal clauses that drafts responses for review—high value, feasible, controlled risk.\n\nTreat AI like a portfolio: VFR + Data Gate + micro-moments. Comment \"TRIAGE\" for the template.",
+    "pause_points": [
+      "Stop random POCs.",
+      "Here’s the 10-day Use-Case Triage Sprint.",
+      "One: VFR scoring.",
+      "Two: Data Readiness Gate.",
+      "Three: Map the moment-of-work.",
+      "Hypothetical example: an RFP assistant...",
+      "Treat AI like a portfolio..."
+    ],
+    "cta": "Run a 10-day Use-Case Triage Sprint. Comment \"TRIAGE\" for the template.",
+    "key_takeaways": [
+      "Rank ideas with VFR: value, reach, frequency, feasibility (incl. TCO), and risk.",
+      "Advance only use cases with Gold data: available, permitted, low sensitivity, clear lineage.",
+      "Target workflow micro-moments with human-in-the-loop, an owner, KPI, and a 90-day plan."
+    ],
+    "engagement_questions": [
+      "Which idea in your backlog would pass the Gold data gate today?",
+      "What single micro-moment slows your team the most—retrieve, summarize, decide, or generate?"
+    ],
+    "word_count": 142,
+    "estimated_duration_seconds": 58
+  },
+  "script_review": {
+    "score": 9,
+    "is_speakable_within_duration": true,
+    "hook_quality": "Strong, executive-relevant, and within the first 3 seconds; clearly addresses ROI pressure and kills random POCs.",
+    "clarity_quality": "Clear and actionable, but one line is dense and the 'VFR' label could confuse since feasibility/TCO/risk are also included.",
+    "brand_alignment": "High. Pragmatic, risk-aware, portfolio framing with governance and owners/KPIs fits an Enterprise AI Insider tone.",
+    "issues": [
+      "Acronym ambiguity: 'VFR scoring' is introduced as Value, Reach, Frequency but then adds feasibility, TCO, and risk, which may confuse.",
+      "The scoring sentence is dense for a 60-second voiceover; consider breaking into shorter beats.",
+      "Minor jargon: 'moment-of-work' could be simplified to 'workflow micro-steps' or 'work moments' for instant clarity.",
+      "The RFP example sentence is long; tightening would improve pacing and breath."
+    ],
+    "recommended_changes": [
+      "Rename 'VFR scoring' to 'Scorecard: Value, Reach, Frequency, Feasibility, Risk, TCO' or explicitly say 'VRF plus Feasibility, Risk, TCO.'",
+      "Split the scoring line into short beats: 'Score Value, Reach, Frequency. Then Feasibility across data, systems, change, and TCO. And Risk. Weight, rank, decide.'",
+      "Change 'Map the moment-of-work' to 'Map the workflow micro-steps' or 'Map the work moments.'",
+      "Tighten the example: 'RFP assistant grounded in approved content and clauses drafts responses for legal review—high value, feasible, controlled risk.'",
+      "Optionally reinforce urgency near the close: 'Do it in 10 days.' before the CTA."
+    ],
+    "approval_status": "approved_with_minor_changes"
+  },
+  "final_script": {
+    "hook": "Boards want AI ROI in quarters, not years. Stop random POCs.",
+    "script": "Boards want AI ROI in quarters, not years. Stop random POCs. Too many ideas, no owners, no KPIs—so nothing ships. Here’s the 10-day Use-Case Triage Sprint.\n\nOne: Scorecard. Score Value, Reach, Frequency. Then Feasibility across data, systems, change, and total cost of ownership. And Risk. Weight, rank, decide.\n\nTwo: Data Readiness Gate. Only Gold data moves: available, permitted, low sensitivity, clear lineage. Everything else parks until governance and masking are ready.\n\nThree: Map the workflow micro-steps. Where do people retrieve, summarize, decide, or generate? Design the assist, set the human-in-the-loop, assign an owner, a KPI, and a 90-day plan.\n\nHypothetical example: an RFP assistant grounded in approved content and legal clauses that drafts responses for legal review—high value, feasible, controlled risk.\n\nTreat AI like a portfolio: Scorecard + Data Gate + micro-moments. Do it in 10 days. Comment \"TRIAGE\" for the template.",
+    "pause_points": [
+      "Stop random POCs.",
+      "Here’s the 10-day Use-Case Triage Sprint.",
+      "One: Scorecard.",
+      "Two: Data Readiness Gate.",
+      "Three: Map the workflow micro-steps.",
+      "Hypothetical example: an RFP assistant...",
+      "Treat AI like a portfolio..."
+    ],
+    "cta": "Run a 10-day Use-Case Triage Sprint. Comment \"TRIAGE\" for the template.",
+    "key_takeaways": [
+      "Use a Scorecard: Value, Reach, Frequency, Feasibility (incl. TCO), and Risk.",
+      "Advance only use cases with Gold data: available, permitted, low sensitivity, clear lineage.",
+      "Target workflow micro-moments with human-in-the-loop, an owner, KPI, and a 90-day plan."
+    ],
+    "engagement_questions": [
+      "Which idea in your backlog would pass the Gold data gate today?",
+      "What single micro-moment slows your team the most—retrieve, summarize, decide, or generate?"
+    ],
+    "word_count": 142,
+    "estimated_duration_seconds": 60,
+    "recording_notes": [
+      "Pace brisk but deliberate; slight pause at each pause point.",
+      "Punch the words: ROI, random POCs, Scorecard, Data Gate, micro-steps.",
+      "Keep sentences short and emphatic; avoid rushing the Feasibility/TCO line.",
+      "On-screen text beats: Scorecard, Data Gate, Micro-moments, 10-Day Sprint, Comment \"TRIAGE\".",
+      "B-roll ideas: dashboards, data lineage visuals, workflow steps, RFP document with highlighted clauses.",
+      "End with a confident call: \"Do it in 10 days.\""
+    ]
+  },
+  "visuals": {
+    "recording_style": "Talking-head, 9:16 vertical, crisp audio, fast-paced with clear pauses at beats. Simple overlays and 2–3 quick b-roll cutaways.",
+    "on_screen_text": [
+      "ROI in quarters, not years",
+      "Stop random POCs",
+      "Too many ideas. No owners. No KPIs.",
+      "10-Day Use-Case Triage Sprint",
+      "1) Scorecard",
+      "Value • Reach • Frequency",
+      "Feasibility: data • systems • change • TCO",
+      "Risk",
+      "2) Data Readiness Gate",
+      "GOLD DATA: available • permitted • low sensitivity • lineage",
+      "3) Map micro-steps",
+      "Retrieve • Summarize • Decide • Generate",
+      "Human-in-the-loop",
+      "Owner + KPI + 90-day plan",
+      "Example: RFP Assistant",
+      "Grounded content + legal clauses",
+      "Draft → Legal review",
+      "Portfolio: Scorecard + Data Gate + Micro-moments",
+      "Do it in 10 days",
+      "Comment “TRIAGE” for the template"
+    ],
+    "simple_broll": [
+      "Screen capture of a simple scorecard spreadsheet (columns: Value, Reach, Frequency, Feasibility, Risk) with a few rows and a total score column.",
+      "Quick shot of sticky notes or a Notion board showing micro-steps: retrieve, summarize, decide, generate.",
+      "Simple data lineage sketch (boxes and arrows) with one source labeled “Gold” highlighted green.",
+      "RFP document on-screen with key clauses highlighted; cursor selects ‘Insert approved clause’.",
+      "Slide or doc with ‘Owner’ field and a KPI (e.g., ‘Cycle time ↓ 30%’) checked.",
+      "Dashboard snippet with a gauge ‘Time saved’ or ‘Cycle time’ trending down.",
+      "Lock icon overlay on a dataset list; checkmark appears on ‘Permitted’ and ‘Lineage: clear’."
+    ],
+    "editing_notes": [
+      "Keep it under 60s. Hard cuts. 5–8% punch-in on key beats: Stop random POCs, Scorecard, Data Gate, Micro-steps, Do it in 10 days.",
+      "Use clean sans-serif for overlays; 3–5 words max per card. Animate with quick fade-up (150ms) and fade-out (100ms).",
+      "Add a soft whoosh SFX on the title card ‘10-Day Use-Case Triage Sprint’ and each numbered section.",
+      "For ‘Feasibility…TCO’, slow slightly and keep overlay on-screen long enough to read (~3s).",
+      "Burn-in captions; avoid covering overlay text. Keep captions bottom-left in the safe area.",
+      "Color code: Scorecard (blue), Data Gate (amber), Micro-steps (green). Keep consistency across overlays.",
+      "End card holds for 1.5s with CTA and subtle ding SFX."
+    ],
+    "caption_style": "High-contrast, sentence case, white text with 2px black stroke, 2 lines max, bottom-left, 70% width, bold key words (ROI, Scorecard, Data Gate, Micro-steps, 10 days).",
+    "camera_notes": [
+      "Tripod at eye level, medium close-up (head and shoulders). Neutral background (office/bookshelf).",
+      "Front key light at 45°, avoid harsh shadows. Keep background blur mild.",
+      "Deliver with punchy cadence; pause and nod slightly at each beat for edit markers.",
+      "Use fingers to count 1, 2, 3 on the three steps for emphasis.",
+      "Smile slightly on CTA; keep energy up but not rushed, especially on Feasibility/TCO."
+    ],
+    "visual_sequence": [
+      {
+        "time_range": "0:00–0:02",
+        "camera": "A-roll, medium close-up, centered.",
+        "on_screen_text": "ROI in quarters, not years",
+        "captions": "Boards want AI ROI in quarters, not years.",
+        "sfx": null,
+        "notes": "Start on you. Confident tone. Overlay pops as you say ‘ROI’."
+      },
+      {
+        "time_range": "0:02–0:03",
+        "camera": "A-roll punch-in 8%.",
+        "on_screen_text": "Stop random POCs",
+        "captions": "Stop random POCs.",
+        "sfx": "light tap",
+        "notes": "Hard cut for impact; brief pause after line."
+      },
+      {
+        "time_range": "0:03–0:07",
+        "camera": "A-roll, normal framing.",
+        "on_screen_text": "Too many ideas. No owners. No KPIs.",
+        "captions": "Too many ideas, no owners, no KPIs—so nothing ships.",
+        "sfx": null,
+        "notes": "Overlay stagger in 3 mini-lines if possible."
+      },
+      {
+        "time_range": "0:07–0:09",
+        "camera": "A-roll, quick center slide.",
+        "on_screen_text": "10-Day Use-Case Triage Sprint",
+        "captions": "Here’s the 10-day Use-Case Triage Sprint.",
+        "sfx": "whoosh",
+        "notes": "Title card full width for 2s then fade."
+      },
+      {
+        "time_range": "0:09–0:18",
+        "camera": "A-roll, slight punch-in.",
+        "on_screen_text": "1) Scorecard",
+        "captions": "One: Scorecard. Score Value, Reach, Frequency. Then Feasibility across data, systems, change, and total cost of ownership. And Risk.",
+        "broll": "Cutaway 1s to spreadsheet scorecard; highlight weighting cells.",
+        "sfx": "soft tick on each list word if timing allows",
+        "notes": "Overlay sequence: ‘Value • Reach • Frequency’, then ‘Feasibility…TCO’, then ‘Risk’."
+      },
+      {
+        "time_range": "0:18–0:25",
+        "camera": "A-roll, normal framing.",
+        "on_screen_text": "2) Data Readiness Gate",
+        "captions": "Two: Data Readiness Gate. Only Gold data moves: available, permitted, low sensitivity, clear lineage.",
+        "broll": "Quick 2s cutaway to lineage sketch; ‘Gold’ source glows green.",
+        "sfx": "whoosh in",
+        "notes": "Overlay swap to ‘GOLD DATA: available • permitted • low sensitivity • lineage’."
+      },
+      {
+        "time_range": "0:25–0:36",
+        "camera": "A-roll, slight punch-in.",
+        "on_screen_text": "3) Map micro-steps",
+        "captions": "Three: Map the workflow micro-steps. Where do people retrieve, summarize, decide, or generate? Design the assist, set the human-in-the-loop, assign an owner, a KPI, and a 90-day plan.",
+        "broll": "1–2s cut to sticky-note flow of micro-steps; quick cursor pointing.",
+        "sfx": null,
+        "notes": "Overlay cycle: ‘Retrieve • Summarize • Decide • Generate’ then ‘Human-in-the-loop’ then ‘Owner + KPI + 90-day plan’."
+      },
+      {
+        "time_range": "0:36–0:44",
+        "camera": "A-roll, normal framing.",
+        "on_screen_text": "Example: RFP Assistant",
+        "captions": "Hypothetical example: an RFP assistant grounded in approved content and legal clauses that drafts responses for legal review—high value, feasible, controlled risk.",
+        "broll": "2s cut to RFP doc with highlighted clauses; ‘Draft → Legal review’ arrow overlay.",
+        "sfx": null,
+        "notes": "Briefly flash ‘Grounded content + legal clauses’ as subtext."
+      },
+      {
+        "time_range": "0:44–0:55",
+        "camera": "A-roll, slight punch-in.",
+        "on_screen_text": "Portfolio: Scorecard + Data Gate + Micro-moments",
+        "captions": "Treat AI like a portfolio: Scorecard + Data Gate + micro-moments. Do it in 10 days.",
+        "broll": "Quick montage: scorecard sheet → gold data funnel → micro-steps board (0.5s each).",
+        "sfx": "whoosh",
+        "notes": "End this beat with bold overlay ‘Do it in 10 days’ centered for 1s."
+      },
+      {
+        "time_range": "0:55–0:60",
+        "camera": "A-roll, smile.",
+        "on_screen_text": "Comment “TRIAGE” for the template",
+        "captions": "Comment “TRIAGE” for the template.",
+        "sfx": "soft ding",
+        "notes": "Hold the CTA; slight nod. Fade out music if any."
+      }
+    ]
+  },
+  "linkedin": {
+    "post": "Boards want AI ROI in quarters, not years. Stop random POCs.\n\nToo many ideas. No owners. No KPIs. Nothing ships.\n\nRun a 10-day Use-Case Triage Sprint:\n\n1) Scorecard\n- Value, Reach, Frequency\n- Feasibility across data, systems, change, and total cost of ownership\n- Risk profile\nWeight, rank, decide.\n\n2) Data Readiness Gate\n- Only move use cases with Gold data: available, permitted, low sensitivity, clear lineage\n- Park the rest until governance and masking are ready\n\n3) Workflow Micro-steps\n- Find the moments where people retrieve, summarize, decide, or generate\n- Design the assist and the human-in-the-loop\n- Assign an owner, a KPI, and a 90-day plan\n\nExample: An RFP assistant grounded in approved content and legal clauses that drafts responses for legal review—high value, feasible, controlled risk.\n\nTreat AI like a portfolio: Scorecard + Data Gate + micro-moments. Do it in 10 days.\n\nComment \"TRIAGE\" for the template.",
+    "hook": "Boards want AI ROI in quarters, not years. Stop random POCs.",
+    "cta": "Run a 10-day Use-Case Triage Sprint. Comment \"TRIAGE\" for the template.",
+    "carousel_idea": [
+      "Slide 1: The Problem — Boards want ROI fast. Random POCs don’t ship.",
+      "Slide 2: The Sprint — 10-Day Use-Case Triage Sprint overview.",
+      "Slide 3: Scorecard — Value, Reach, Frequency. Feasibility (data, systems, change, TCO). Risk.",
+      "Slide 4: Weight & Rank — How to weight criteria and stack-rank ideas.",
+      "Slide 5: Data Readiness Gate — Only Gold data advances (available, permitted, low sensitivity, clear lineage).",
+      "Slide 6: Workflow Micro-steps — Identify retrieve/summarize/decide/generate moments; define human-in-the-loop.",
+      "Slide 7: Ownership & KPIs — Assign owner, KPI, and 90-day plan for each shortlisted use case.",
+      "Slide 8: Example — RFP assistant grounded in approved content and legal clauses.",
+      "Slide 9: Portfolio Mindset — Scorecard + Data Gate + micro-moments.",
+      "Slide 10: CTA — Do it in 10 days. Comment “TRIAGE” for the template."
+    ],
+    "comment_strategy": [
+      "Kickoff question: Which idea in your backlog would pass the Gold data gate today—and why?",
+      "Engage practitioners: What single micro-moment slows your team the most—retrieve, summarize, decide, or generate?",
+      "Follow-up thread: How are you weighting Feasibility vs. Value in your environment? What’s worked?",
+      "Template share: When someone comments “TRIAGE,” reply with a brief note and link/instructions to access the template.",
+      "Sector-specific nudge: Ask commenters to share their industry so you can suggest one high-signal micro-moment for their context."
+    ],
+    "hashtags": [
+      "#EnterpriseAI",
+      "#AIStrategy",
+      "#UseCases",
+      "#DataGovernance",
+      "#ChangeManagement",
+      "#GenAI",
+      "#DigitalTransformation",
+      "#ProductLeadership",
+      "#AIAdoption",
+      "#OperationalExcellence"
+    ]
+  },
+  "thumbnail": {
+    "thumbnail_text": "STOP RANDOM POCs",
+    "alternate_texts": [
+      "10-DAY AI TRIAGE",
+      "FIND HIGH-VALUE AI",
+      "AI THAT SHIPS (ROI)",
+      "SCORECARD + DATA GATE",
+      "PRIORITIZE AI IN 10 DAYS"
+    ],
+    "layout": "Right side: big 3-line headline, tight kerning, uppercase. Left side: presenter waist-up, slight angle, looking to camera. Subtle scorecard checklist ghosted in the background. Small top-left tag: \"AI ROI\". Bottom strip: minimal icons (checklist, lock, flow arrows) separated by thin dividers.",
+    "emotion": "Confident and assertive, calm focus (no shock face).",
+    "color_palette": [
+      "#0B1F3B",
+      "#1F2937",
+      "#FFFFFF",
+      "#2F80ED",
+      "#2AD178",
+      "#E63946"
+    ],
+    "visual_hook": "Idea funnel graphic feeding through a padlocked \"Data Gate\" into a few dollar signs; faint checklist overlay behind the text."
+  },
+  "calendar": {
+    "best_day": "Wednesday",
+    "best_time": "11:30 AM ET",
+    "platform_plan": "YouTube Shorts (primary)\n- Title: \"Stop Random POCs: 10-Day AI Use-Case Triage\"\n- Description (3 lines): \"Boards want AI ROI in quarters, not years. Use this 10-day triage to pick winners fast. Comment 'TRIAGE' for the template.\" + landing page UTM link\n- Hashtags: #EnterpriseAI #GenAI #AIUseCases #AIGovernance #DigitalTransformation\n- Pin a comment with the CTA + link; add end screen to a playlist: AI Portfolio Sprint\n- Add captions; test 2 thumbnails/first-frames; post to Community tab with a poll: \"Your biggest blocker? Data/Owners/KPIs/Risk\"\n\nLinkedIn (native, day 0 or day 1)\n- Post the vertical clip + a 1–2 sentence hook; include 3 bullet takeaways and question: \"Which backlog idea passes the Gold data gate today?\"\n- Attach a 3-slide carousel: Scorecard, Data Gate, Micro-moments; link to template in first comment\n- Hashtags: #EnterpriseAI #AIGovernance #CIO #COO #PMO #LegalOps; encourage employee reshares\n\nX (Twitter)\n- Tweet the clip with a concise hook + 1–2 hashtags (#EnterpriseAI #GenAI); thread with the 10-day outline\n- Retweet at +6h and +24h with alternate copy\n\nTikTok/IG Reels\n- Reuse the Short; on-screen text beats: Scorecard / Data Gate / Micro-moments / 10-Day Sprint\n- CTA tweak: \"DM 'TRIAGE' for the template\" (IG) and link in bio (TikTok)\n\nNewsletter (within 72 hours)\n- Subject: \"Ship AI in 10 Days: The Use-Case Triage Sprint\"\n- Include embedded Short, 3 key takeaways, link to template, and the poll\n\nWebsite/Blog (within 1 week)\n- Create a short post with the video embed, transcript, and downloadable triage scorecard; add VideoObject schema for SEO\n\nCommunities/Advocacy\n- Share in relevant Slack/Teams channels with a one-line summary and the template link; ask for comments with \"TRIAGE\"\n\nTracking\n- KPIs: 7-day views, avg view duration (>40%), CTR to template (>5%), comments using \"TRIAGE\", LinkedIn saves/shares\n- Use UTM tags across platforms; review analytics at +48h and +7d",
+    "follow_up_topics": [
+      "Walkthrough: Build the Value–Reach–Frequency Scorecard with weights and examples",
+      "Data Readiness Gate: lineage, permissions, sensitivity, masking—practical checks",
+      "Feasibility and TCO: estimating model, infra, integration, and change costs",
+      "Human-in-the-loop patterns for legal, finance, and support workflows",
+      "Case study: RFP assistant from idea to 90-day pilot",
+      "Risk review: policy, SOC2/ISO impacts, red-teaming prompts and outputs",
+      "From POC to production: MLOps/LMMOps and guardrails that scale",
+      "KPI design: outcome metrics vs proxy metrics for AI assistants",
+      "Portfolio governance: quarterly reviews, kill/scale decisions, budget gates",
+      "Build vs buy: when to use off-the-shelf copilots vs custom",
+      "Micro-moment mapping tutorial with real documents and screens",
+      "Change management: role owners, training, enablement assets"
+    ],
+    "repurposing_strategy": "Immediate (Week 1)\n- Cut 3 micro-clips (10–15s each): Scorecard, Data Gate, Micro-moments; post as Shorts/Reels/TikTok\n- Create a 5–7 slide LinkedIn carousel summarizing the 10-day sprint; export as PDF lead magnet\n- Publish a 400–600 word blog with transcript and link to the template; add VideoObject schema\n- Convert script into a Twitter/X thread and a short email for the newsletter\n\nLead capture\n- Landing page: \"Triage Sprint Template\" (Scorecard + Data Gate checklist + 90-day plan sheet)\n- Pinned comment/CTA on every platform to drive to the landing page; auto-reply to \"TRIAGE\" with the link\n\nEvergreen (Weeks 2–4)\n- Record a 12–15 min long-form YouTube explainer: live build of the scorecard and a mock RFP flow\n- Host a 30-min live Q&A; clip 5 FAQs into Shorts\n- Turn the template into a Notion or Google Sheet; create a 3-minute tutorial Loom video\n\nSyndication\n- Post a condensed version to industry forums/newsletters; pitch as a guest tip in partner newsletters\n- Republish the blog on Medium/LinkedIn Articles after 2 weeks with canonical link\n\nOptimization\n- A/B test hooks: \"Stop random POCs\" vs \"10-day AI ROI\"\n- Test first-frame text, caption styles, and thumbnail colorways; iterate based on 7-day retention and CTR",
+    "content_series_fit": "Series: \"AI Portfolio Sprint\"\n- Episode 1 (this Short): The 10-Day Use-Case Triage\n- Episode 2: Scorecard deep dive (weights, examples, template)\n- Episode 3: Data Readiness Gate (lineage, permissions, masking)\n- Episode 4: Micro-moment mapping + HITL patterns\n- Episode 5: Feasibility/TCO calculator and budget gates\n- Episode 6: Case study—RFP assistant in 90 days\nCadence: weekly Shorts + a monthly 12–15 min long-form recap. All episodes drive to the same template and playlist with consistent thumbnails and on-screen text beats."
+  }
+}

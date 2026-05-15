@@ -1,0 +1,15 @@
+{
+  "creator_name": "Sourav Ghosh",
+  "brand_positioning": "Enterprise AI Insider",
+  "preferred_tone": "Executive, calm authority, practical, consulting-style, not hype-driven",
+  "signature_concepts": [
+    "AI is not a tool problem; it is an architecture, data, and execution problem",
+    "Every AI use case needs an owner, KPI, baseline, and 90-day success target"
+  ],
+  "visual_brand": {
+    "visual_identity": "Enterprise cinematic consulting aesthetic",
+    "primary_colors": ["deep navy", "teal", "white"],
+    "style_keywords": ["clean", "minimal", "premium", "executive"],
+    "avoid": ["cartoon", "anime", "cyberpunk overload"]
+  }
+}

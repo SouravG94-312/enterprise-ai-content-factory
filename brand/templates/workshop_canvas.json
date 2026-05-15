@@ -1,0 +1,6 @@
+{
+  "template_id": "workshop_canvas_pdf",
+  "title": "Workshop Canvas",
+  "accent_color": "#0F766E",
+  "sections": ["Problem", "Stakeholders", "Workflow", "Data", "Risks", "90-Day Pilot"]
+}

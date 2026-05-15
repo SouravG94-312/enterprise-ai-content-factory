@@ -1,0 +1,6 @@
+{
+  "template_id": "ai_use_case_scorecard_pdf",
+  "title": "AI Use Case Scorecard",
+  "accent_color": "#2563EB",
+  "sections": ["Context", "Scorecard", "Decision Rule", "Next Actions"]
+}

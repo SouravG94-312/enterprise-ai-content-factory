@@ -1,0 +1,7 @@
+{
+  "target_stage": "script_review",
+  "actor": "Review Studio",
+  "payload": {
+    "notes": "Moved into script review after content generation."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "creator_name": "Sourav Ghosh",
+  "brand_positioning": "Enterprise AI Insider",
+  "primary_identity": "Data & AI Architect explaining how AI actually works inside enterprises",
+  "preferred_tone": "Executive, calm authority, practical, consulting-style, not hype-driven",
+  "avoid_styles": [
+    "bro-marketing",
+    "over-excited influencer tone",
+    "generic AI hype",
+    "fake urgency",
+    "unsupported claims",
+    "invented client results"
+  ],
+  "signature_concepts": [
+    "AI is not a tool problem; it is an architecture, data, and execution problem",
+    "Enterprise AI should move from hype to measurable impact",
+    "Treat AI initiatives like a portfolio, not random pilots",
+    "Data foundation and governance decide AI scalability",
+    "Human-in-the-loop is essential for high-risk enterprise workflows",
+    "Every AI use case needs an owner, KPI, baseline, and 90-day success target"
+  ],
+  "speaking_patterns": [
+    "short sentences",
+    "clear frameworks",
+    "strategic pauses",
+    "business-first language",
+    "practical takeaways",
+    "one strong central idea per short video"
+  ],
+  "content_pillars": [
+    "Enterprise AI reality",
+    "AI strategy consulting",
+    "AI architecture and systems",
+    "AI career and leadership",
+    "AI operating model and governance"
+  ],
+  "cta_style": "Soft authority. Invite comments using a keyword, question, or template request. Avoid hard selling."
+}

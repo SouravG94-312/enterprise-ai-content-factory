@@ -1,0 +1,47 @@
+{
+  "visual_identity": "Enterprise cinematic consulting aesthetic for Data & AI thought leadership",
+  "primary_colors": ["deep navy", "teal", "white", "dark gray", "soft cyan"],
+  "style_keywords": [
+    "clean",
+    "minimal",
+    "premium",
+    "executive",
+    "modern enterprise AI",
+    "consulting framework",
+    "presentation-grade",
+    "legible typography"
+  ],
+  "preferred_visual_types": [
+    "consulting framework visuals",
+    "2x2 matrices",
+    "value stream maps",
+    "scorecards",
+    "dashboard mockups",
+    "workflow diagrams",
+    "enterprise operating model diagrams",
+    "AI governance visuals"
+  ],
+  "preferred_styles": [
+    "minimal consulting slide aesthetic",
+    "soft cinematic lighting",
+    "subtle glassmorphism",
+    "flat vector plus premium depth",
+    "clear labels and safe margins"
+  ],
+  "avoid": [
+    "cartoon",
+    "anime",
+    "gaming aesthetic",
+    "cyberpunk overload",
+    "neon clutter",
+    "cheap stock photo look",
+    "overly complex 3D networks",
+    "fake UI with unreadable text"
+  ],
+  "default_aspect_ratios": {
+    "youtube_shorts": "9:16",
+    "long_form_youtube": "16:9",
+    "linkedin_carousel": "4:5",
+    "thumbnail": "16:9"
+  }
+}
